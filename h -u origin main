@@ -1,0 +1,264 @@
+[33mcommit 449aee58e5f509fa26d5b9397a1bea9eded84280[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m
+Author: LenaOkh <elenaokh1@gmail.com>
+Date:   Fri Sep 26 01:01:47 2025 -0400
+
+    first commit
+
+[33mcommit 195d35cf64a1632d73b613fa920fd3318c9e91b2[m
+Author: LenaOkh <elenaokh1@gmail.com>
+Date:   Fri Sep 26 00:43:10 2025 -0400
+
+    new
+
+[33mcommit fa63f1a0a9f39fc9ef1dea993214479dfb5bf244[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m
+Merge: d24238d f3c7ad0
+Author: John Vajda <john.vajda@deepgram.com>
+Date:   Thu Jul 3 17:57:36 2025 -0600
+
+    Merge pull request #38 from deepgram-starters/czc/token-based-auth
+    
+    Use token-based auth instead of temp keys
+
+[33mcommit f3c7ad0d22d432d824045c2365697e7ddb2ace8e[m
+Author: Christine Chapman <christine.chapman@deepgram.com>
+Date:   Tue Jun 24 09:33:50 2025 -0400
+
+    fix spacing
+
+[33mcommit 9f7c92ac319066ff95ab58d0e9454e30195d47c4[m
+Author: Christine Chapman <christine.chapman@deepgram.com>
+Date:   Fri Jun 20 18:18:28 2025 -0400
+
+    Use token-based auth instead of temp keys
+    
+    - Token-based auth is the DG-recommended approach
+    - Migrate to new SDK version
+
+[33mcommit d24238d8cc3efadf14618d36d4777e12bf1ca4de[m
+Merge: f161e5a 46a390a
+Author: John Vajda <john.vajda@deepgram.com>
+Date:   Tue Mar 11 13:24:24 2025 -0600
+
+    Merge pull request #28 from deepgram-starters/chore/add-security-file
+    
+    add security file + updates toml
+
+[33mcommit 46a390adfffb11d3b2a315238d9ced0deed0d477[m
+Author: John Vajda <john.vajda@deepgram.com>
+Date:   Tue Mar 11 13:23:32 2025 -0600
+
+    add security file + updates toml
+
+[33mcommit f161e5aadf311f27934814b019bb9980aded19b2[m
+Merge: 474b3df dffe506
+Author: John Vajda <john.vajda@deepgram.com>
+Date:   Tue Mar 11 13:15:55 2025 -0600
+
+    Merge pull request #27 from deepgram-starters/chore/update-readme
+    
+    Update README.md
+
+[33mcommit dffe506841ae33438b18de421ed840a7f1de6647[m
+Author: John Vajda <john.vajda@deepgram.com>
+Date:   Tue Mar 11 13:14:50 2025 -0600
+
+    Update README.md
+
+[33mcommit 474b3dfb8eb3bad6ac997c02ba63c82650ad995c[m
+Author: Luke Oliff <luke@lukeoliff.com>
+Date:   Wed Feb 5 17:50:26 2025 +0000
+
+    feat: Update App.tsx for default model change (#23)
+
+[33mcommit a9cf5938f231be3e475d40276fbc2e6190e6116c[m[33m ([m[1;33mtag: [m[1;33m1.0.2[m[33m)[m
+Author: semantic-release-bot <semantic-release-bot@martynus.net>
+Date:   Thu Jul 11 09:53:12 2024 +0000
+
+    chore(release): 1.0.2 [skip ci]
+    
+    ## [1.0.2](https://github.com/deepgram-starters/nextjs-live-transcription/compare/1.0.1...1.0.2) (2024-07-11)
+    
+    ### Bug Fixes
+    
+    * iOS Safari crash fix ([ef87b92](https://github.com/deepgram-starters/nextjs-live-transcription/commit/ef87b9211ed91c46e560c4f4e50ca8cd8687af13))
+
+[33mcommit d4506050dc79d044a2d19a4322a2da1d0f44991a[m
+Merge: fbf0bc4 ef87b92
+Author: Luke Oliff <luke@lukeoliff.com>
+Date:   Thu Jul 11 10:52:40 2024 +0100
+
+    Merge pull request #13 from mazshakibaii/patch-1
+    
+    fix: iOS Safari crash fix
+
+[33mcommit ef87b9211ed91c46e560c4f4e50ca8cd8687af13[m
+Author: Maz <mazshakibaii@gmail.com>
+Date:   Tue Jun 4 17:10:05 2024 +0100
+
+    fix: iOS Safari crash fix
+    
+    When using Safari on iOS, an empty packet is sent within the first few seconds of connecting. This causes the connection to close. By checking that e.data.size > 0, we only send packets with data to the Deepgram API, preventing this from happening.
+
+[33mcommit fbf0bc4ee2d0af8fe24eebde0720631482000f37[m
+Author: Luke Oliff <luke@lukeoliff.com>
+Date:   Sat Jun 1 17:29:36 2024 +0100
+
+    Update deepgram.toml
+
+[33mcommit aaea0cad5247d3655773ef26102c5919fd8d1dbb[m
+Author: Luke Oliff <luke@lukeoliff.com>
+Date:   Sat Jun 1 17:29:06 2024 +0100
+
+    Update README.md
+
+[33mcommit bad8278456e456030d728f5ae05b87e992f25ed8[m
+Author: Luke Oliff <luke@lukeoliff.com>
+Date:   Fri May 31 21:08:21 2024 +0100
+
+    Update deepgram.toml
+
+[33mcommit bcb1adbe9cbe3ce6892ee67cc91f770fac1ff025[m
+Author: Luke Oliff <luke@lukeoliff.com>
+Date:   Fri May 31 21:07:34 2024 +0100
+
+    Update deepgram.toml
+
+[33mcommit 65fb2c7a05e27ee5a0e200647825313f40f68a24[m
+Author: Luke <luke@lukeoliff.com>
+Date:   Sat May 4 11:01:25 2024 -0700
+
+    chore: update supporting files
+
+[33mcommit c4d10d6c21e21a0b98eb4ab52f110afef5baa308[m
+Author: Luke Oliff <luke@lukeoliff.com>
+Date:   Sat May 4 18:32:56 2024 +0100
+
+    chore: update sample.env.local to remove other required keys
+
+[33mcommit 70b334d53a716ff45fb3d3c16cf37904051eca85[m[33m ([m[1;33mtag: [m[1;33m1.0.1[m[33m)[m
+Author: semantic-release-bot <semantic-release-bot@martynus.net>
+Date:   Sat May 4 16:22:57 2024 +0000
+
+    chore(release): 1.0.1 [skip ci]
+    
+    ## [1.0.1](https://github.com/deepgram-starters/nextjs-live-transcription/compare/1.0.0...1.0.1) (2024-05-04)
+    
+    ### Bug Fixes
+    
+    * cannot set caption to undefined as it was strict string ([8c76d48](https://github.com/deepgram-starters/nextjs-live-transcription/commit/8c76d48c819bab0faa7219a7d76a064b2e7000d6))
+
+[33mcommit 8c76d48c819bab0faa7219a7d76a064b2e7000d6[m
+Author: Luke <luke@lukeoliff.com>
+Date:   Sat May 4 09:22:27 2024 -0700
+
+    fix: cannot set caption to undefined as it was strict string
+
+[33mcommit de02fd7ff043eaec8cf8a03b009a7b2b62bca4bb[m[33m ([m[1;33mtag: [m[1;33m1.0.0[m[33m)[m
+Author: semantic-release-bot <semantic-release-bot@martynus.net>
+Date:   Sat May 4 15:02:55 2024 +0000
+
+    chore(release): 1.0.0 [skip ci]
+    
+    # 1.0.0 (2024-05-04)
+    
+    ### Bug Fixes
+    
+    * change the label on the playground box ([9e37111](https://github.com/deepgram-starters/nextjs-live-transcription/commit/9e37111b3a0fb7a2e1c3ff8db26aa4b7631ade8f))
+    * enable smart_format ([4ed2519](https://github.com/deepgram-starters/nextjs-live-transcription/commit/4ed25197eb7a0b9b1c47950df75821339a2ef242))
+    * fix dependency issue ([bfe2be6](https://github.com/deepgram-starters/nextjs-live-transcription/commit/bfe2be6d775f9a7142800d1cc191166af0ac1d8a))
+    * fix incorrect url ([e7e7536](https://github.com/deepgram-starters/nextjs-live-transcription/commit/e7e753637fa89cd1865705e6b497671433b1cbf0))
+    * loading alignment was off-center ([fcccf07](https://github.com/deepgram-starters/nextjs-live-transcription/commit/fcccf074746dc1afcf72b9de25da714fe312d251))
+    * remove unused code - whoops ([1f9cdc7](https://github.com/deepgram-starters/nextjs-live-transcription/commit/1f9cdc7bc1f87d9d0bb58774dbf27e52cb8508ba))
+    
+    ### Features
+    
+    * apply some feedback ([230d265](https://github.com/deepgram-starters/nextjs-live-transcription/commit/230d2651324d4a7a8ca93487e2ea23dc3f65bc0f))
+    * initial commit working next.js demo ([a3faf0f](https://github.com/deepgram-starters/nextjs-live-transcription/commit/a3faf0ffa03773ed668890aba5c6c75414a6f2b8))
+    * update title and description ([cc510ea](https://github.com/deepgram-starters/nextjs-live-transcription/commit/cc510ea42591b8a818c103176740e03924767703))
+
+[33mcommit cfb44ff5bed71dc8b3f27ec809277a5cdf922b8e[m
+Author: Luke <luke@lukeoliff.com>
+Date:   Sat May 4 08:02:15 2024 -0700
+
+    feat!: rebuilt using reusable code from agent project
+
+[33mcommit 72a82cadfa215279eaed6ee2481bdd4ef4eddfd2[m
+Merge: e7e7536 7480ebe
+Author: John Vajda (JV) <john.vajda@deepgram.com>
+Date:   Thu Jan 18 16:50:39 2024 -0700
+
+    Merge pull request #3 from deepgram-starters/readme-updates
+    
+    updates readme
+
+[33mcommit 7480ebeb6c63a3b38680d738f34e7d0b27968aaf[m
+Author: John Vajda <john.vajda@deepgram.com>
+Date:   Thu Jan 18 16:46:01 2024 -0700
+
+    updates readme
+
+[33mcommit e7e753637fa89cd1865705e6b497671433b1cbf0[m
+Author: Luke Oliff <luke@lukeoliff.com>
+Date:   Thu Nov 9 15:54:17 2023 +0000
+
+    fix: fix incorrect url
+
+[33mcommit 1f9cdc7bc1f87d9d0bb58774dbf27e52cb8508ba[m
+Author: Luke Oliff <luke@lukeoliff.com>
+Date:   Wed Nov 8 13:00:39 2023 +0000
+
+    fix: remove unused code - whoops
+
+[33mcommit 8da74756c5aa0e346766d8ae9e3b1e018e2fa2c3[m
+Author: Luke Oliff <luke@lukeoliff.com>
+Date:   Wed Nov 8 10:41:57 2023 +0000
+
+    chore: smol changes to the readme
+
+[33mcommit cc510ea42591b8a818c103176740e03924767703[m
+Author: Luke Oliff <luke@lukeoliff.com>
+Date:   Wed Nov 8 10:28:35 2023 +0000
+
+    feat: update title and description
+
+[33mcommit 9e37111b3a0fb7a2e1c3ff8db26aa4b7631ade8f[m
+Author: Luke Oliff <luke@lukeoliff.com>
+Date:   Wed Nov 8 09:54:16 2023 +0000
+
+    fix: change the label on the playground box
+
+[33mcommit 230d2651324d4a7a8ca93487e2ea23dc3f65bc0f[m
+Author: Luke Oliff <luke@lukeoliff.com>
+Date:   Mon Nov 6 17:01:46 2023 +0000
+
+    feat: apply some feedback
+
+[33mcommit 4ed25197eb7a0b9b1c47950df75821339a2ef242[m
+Author: Luke Oliff <luke@lukeoliff.com>
+Date:   Mon Nov 6 15:37:19 2023 +0000
+
+    fix: enable smart_format
+
+[33mcommit fcccf074746dc1afcf72b9de25da714fe312d251[m
+Author: Luke Oliff <luke@lukeoliff.com>
+Date:   Mon Nov 6 13:58:15 2023 +0000
+
+    fix: loading alignment was off-center
+
+[33mcommit bfe2be6d775f9a7142800d1cc191166af0ac1d8a[m
+Author: Luke Oliff <luke@lukeoliff.com>
+Date:   Mon Nov 6 13:20:24 2023 +0000
+
+    fix: fix dependency issue
+
+[33mcommit a3faf0ffa03773ed668890aba5c6c75414a6f2b8[m
+Author: Luke Oliff <luke@lukeoliff.com>
+Date:   Mon Nov 6 13:14:01 2023 +0000
+
+    feat: initial commit working next.js demo
+
+[33mcommit bca937ccb254a7d3b069c957a7b2663fe3b47053[m
+Author: Luke Oliff <luke@lukeoliff.com>
+Date:   Sat Nov 4 09:38:35 2023 +0000
+
+    Initial commit from Create Next App
